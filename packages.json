@@ -1,0 +1,66 @@
+[
+  {
+    "id": "Microsoft.WindowsTerminal",
+    "name": "Windows Terminal",
+    "version": "1.16.10233.0",
+    "publisher": "Microsoft Corporation",
+    "description": "The new Windows Terminal, a modern, feature-rich, productive terminal application for command-line users.",
+    "tags": ["terminal", "console", "powershell", "cmd", "ssh"]
+  },
+  {
+    "id": "Microsoft.VisualStudioCode",
+    "name": "Visual Studio Code",
+    "version": "1.85.1",
+    "publisher": "Microsoft Corporation",
+    "description": "Visual Studio Code is a code editor redefined and optimized for building and debugging modern web and cloud applications.",
+    "tags": ["editor", "code", "javascript", "typescript", "python"]
+  },
+  {
+    "id": "Git.Git",
+    "name": "Git",
+    "version": "2.43.0",
+    "publisher": "Git Team",
+    "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
+    "tags": ["version-control", "git", "vcs"]
+  },
+  {
+    "id": "Mozilla.Firefox",
+    "name": "Mozilla Firefox",
+    "version": "121.0",
+    "publisher": "Mozilla Corporation",
+    "description": "Firefox is a free, open source, cross-platform web browser.",
+    "tags": ["browser", "web", "firefox"]
+  },
+  {
+    "id": "VideoLAN.VLC",
+    "name": "VLC Media Player",
+    "version": "3.0.18",
+    "publisher": "VideoLAN",
+    "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, DVDs, Audio CDs, VCDs, and various streaming protocols.",
+    "tags": ["media", "player", "video", "audio"]
+  },
+  {
+    "id": "7zip.7zip",
+    "name": "7-Zip",
+    "version": "23.01",
+    "publisher": "Igor Pavlov",
+    "description": "7-Zip is a file archiver with a high compression ratio.",
+    "tags": ["archiver", "compression", "zip", "7z"]
+  },
+  {
+    "id": "Notepad++.Notepad++",
+    "name": "Notepad++",
+    "version": "8.6.3",
+    "publisher": "Don Ho",
+    "description": "Notepad++ is a free (as in \"free speech\" and also as in \"free beer\") source code editor and Notepad replacement.",
+    "tags": ["editor", "text", "notepad"]
+  },
+  {
+    "id": "GIMP.GIMP",
+    "name": "GIMP",
+    "version": "2.10.32",
+    "publisher": "The GIMP Team",
+    "description": "GIMP is an acronym for GNU Image Manipulation Program. It is a freely distributed program for such tasks as photo retouching, image composition and image authoring.",
+    "tags": ["graphics", "image", "editor", "photo"]
+  }
+]
